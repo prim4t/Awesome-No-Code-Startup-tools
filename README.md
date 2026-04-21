@@ -55,6 +55,7 @@
 - [crew3](https://crew3.xyz/) The future of communities
 - [TestApp.io](https://testapp.io/) Built by developers to solve the pain of app distribution for development teams 💪 
 - [mailerlite](https://www.mailerlite.com/) Digital marketing tools to grow your audience faster and drive revenue smarter
+- [NoCodeVista](https://nocodevista.com/) - No-code website builder tool for creating stunning sites visually.
 
 
 ### web3
