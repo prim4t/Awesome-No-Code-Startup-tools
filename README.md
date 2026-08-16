@@ -51,6 +51,7 @@
 - [bookmark](https://www.bookmark.com/) Let our Ai powered website builder get your business online in minutes.
 - [strikingly](https://www.strikingly.com/) Make a website in minutes 
 - [synthesia](https://www.synthesia.io/) Create studio-quality videos, in minutes
+- [videos.social](https://videos.social/?utm_source=prim4t-awesome-no-code-startup-tools&utm_medium=directory&utm_campaign=listing-wave-d) Turn blogs, PDFs, and prompts into editable faceless videos. Start free — 1 render included.
 - [teta](https://teta.so/) Build an app in a weekend.
 - [crew3](https://crew3.xyz/) The future of communities
 - [TestApp.io](https://testapp.io/) Built by developers to solve the pain of app distribution for development teams 💪 
