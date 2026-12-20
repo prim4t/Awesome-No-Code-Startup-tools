@@ -55,6 +55,7 @@
 - [crew3](https://crew3.xyz/) The future of communities
 - [TestApp.io](https://testapp.io/) Built by developers to solve the pain of app distribution for development teams 💪 
 - [mailerlite](https://www.mailerlite.com/) Digital marketing tools to grow your audience faster and drive revenue smarter
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 
 ### web3
