@@ -59,6 +59,7 @@
 
 ### web3
 - [crew3](https://crew3.xyz/) The future of communities
+- [Feedvote](https://feedvote.app) - No-code public feedback boards, roadmaps, and changelogs with embeddable widgets (free tier).
 
 
 <a > <img width ='100%'  height ='10px' src ='https://upload.wikimedia.org/wikipedia/commons/b/bf/GradientPurpleBlue.png'> </a>
