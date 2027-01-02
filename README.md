@@ -30,6 +30,7 @@
 ### More tools:
 
 - [Volley](http://volleyapp.com/) Video messaging for teams and professionals 
+- [WhiteLabelSaaS](https://whitelabelsaas.io) Directory comparing 90+ white-label SaaS platforms for agencies with wholesale pricing and a free reseller margin calculator
 - [Code2](http://code2.io/) The easiest way to build web apps 
 - [Make](https://make.com/)  Design, build and automate anything at the speed of your ideas. 
 - [Trainn](https://trainn.co/) Accelerate product adoption with product training videos. 
